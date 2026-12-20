@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. The Compose theme (ExpenseTrackerTheme) is the primary theme;
+         this XML theme is only used for the window background before Compose renders.
+         Uses Theme.MaterialComponents to avoid attribute conflicts with Material3 Compose. -->
+    <style name="Theme.ExpenseTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>
